@@ -145,6 +145,7 @@ df = pd.DataFrame(data)
 
 <img src="Pandas CheetSheet\Pandas_Cheat_Sheet-1,Pandas_Cheat_Sheet-2\Pandas_Cheat_Sheet-1.svg" alt="cheet sheet">
 <img src="Pandas CheetSheet\Pandas_Cheat_Sheet-1,Pandas_Cheat_Sheet-2\Pandas_Cheat_Sheet-2.svg">
+
 ---
 
 ## 🧩 LeetCode Problems
